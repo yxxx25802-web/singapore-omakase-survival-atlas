@@ -1,0 +1,10 @@
+name,type,status,opened,closed,years,area,address,lunch_sgd_from,dinner_sgd_from,seats,ownership,lat_approx,lng_approx,note
+Jin Ting Wan,fine,open,2025,,1,Marina Bay Sands,"Level 55 Tower 1, 10 Bayfront Ave",58,158,162,casino/hotel (MBS),1.2840,103.8608,"1* 2026 new; Cantonese; opened 23 Jul 2025; seats approx"
+Loca Niru,fine,open,2025,,1,Dhoby Ghaut,"House of Tan Yeok Nee, 101 Penang Rd #02-01",,298,36,heritage landlord/foundation-backed,1.3005,103.8435,"1* 2026 new; French-Japanese; opened 6 Nov 2025; dinner only at opening"
+Tenshima,omakase,open,2023,,3,Marina Centre,"Millenia Walk #01-09/10, 9 Raffles Blvd",198,450,10,chef-owner (ThreeMM),1.2930,103.8595,"1* 2026 new; tempura omakase; 2026 menu prices, ++ status unclear"
+Yong Fu,fine,open,2024,,2,Marina Centre,"Suntec City Tower 5 #01-444, 3 Temasek Blvd",80,150,,Shanghai group import,1.2935,103.8575,"1* 2026 promoted from Selected; Ningbo; prices est. range; opened Nov 2024 (some sources Jun 2024 soft opening)"
+Restaurant Fiz,fine,open,2023,,3,Tanjong Pagar,"21 Tanjong Pagar Rd #01-01/02",88,198,,chef-owner + ABR group,1.2785,103.8435,"Michelin Selected + Green Star 2026; opened Jun 2023"
+Mustard Seed,fine,open,2019,,7,Serangoon Gardens,75 Brighton Crescent,188,188,23,independent chef-owner,1.3635,103.8645,"Michelin Selected 2026; omakase-style tasting; suburban survivor"
+Somma,fine,open,2024,,2,River Valley/New Bahru,"46 Kim Yam Rd #04-02 New Bahru",178,268,36,Lo & Behold group,1.2935,103.8365,"Michelin Selected 2026; Puglian tasting; opened Sep 2024; seats 36-44 conflicting"
+Ammakase,omakase,open,2024,,2,CBD/Raffles Place,"One Raffles Place #04-48, 1 Raffles Place",49,169,,independent/group est.,1.2845,103.8511,"Michelin Selected 2025-2026; Indian omakase; opened year approx-unverified"
+Sushi Oono,omakase,open,2024,,2,Robertson/Mohamed Sultan,14 Mohamed Sultan Rd #01-01,220,330,,independent chef-owner,1.2936,103.8416,"Michelin Selected 2026 new; opened 2 May 2024"

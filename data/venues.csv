@@ -1,0 +1,102 @@
+name,type,status,opened,closed,years,area,address,lunch_sgd_from,dinner_sgd_from,seats,ownership,lat_approx,lng_approx,note
+Les Amis,fine,open,1994,,32,Orchard,"Shaw Centre, 1 Scotts Rd",180,350,40,large group (Les Amis),1.3062,103.8319,3* 2026
+Odette,fine,open,2015,,11,Civic/Marina,"National Gallery, 1 St Andrew's Rd",200,400,40,group (Lo & Behold)+chef-owner,1.2903,103.8515,3*
+Zen,fine,open,2018,,8,Keong Saik/Bukit Pasoh,41 Bukit Pasoh Rd,,550,30,celebrity import+Unlisted,1.2798,103.8414,3* shophouse
+1887 by Andre,fine,open,2026,,0,Civic/Marina,"Raffles Hotel, 1 Beach Rd",,338,,hotel+celebrity chef,1.2949,103.8545,2* debut 2026
+Cloudstreet,fine,open,2019,,7,CBD/Amoy,84 Amoy St,,350,,Unlisted group,1.2795,103.846,2*
+Jaan by Kirk Westaway,fine,open,2010,,16,Civic/Marina,"Swissotel Stamford, 2 Stamford Rd",180,380,40,hotel,1.2933,103.8536,2*; Kirk era 2015-
+Meta,fine,open,2015,,11,Robertson/Mohamed Sultan,9 Mohamed Sultan Rd,,350,,chef-owner/independent,1.288,103.8415,2*
+Saint Pierre,fine,open,2000,,26,CBD/Marina,"One Fullerton, 1 Fullerton Rd",180,350,,chef group (Stroobant),1.2863,103.8545,2*
+Seroja,fine,open,2022,,4,Bugis,"Duo Galleria, 7 Fraser St",,280,,independent chef,1.299,103.857,2* 2026
+Shoukouwa,omakase,open,2016,,10,CBD/Marina,"One Fullerton, 1 Fullerton Rd",380,680,8,chef group (Stroobant),1.2863,103.8545,2* sushi
+Sushi Sakuta,omakase,open,2022,,4,Marina,Millenia Walk/Capitol area,350,580,16,independent chef,1.293,103.861,2*
+Thevar,fine,open,2018,,8,Keong Saik,9 Keong Saik Rd,,300,,independent chef,1.2793,103.8412,2*
+Araya,fine,open,2023,,3,Duxton,"Mondrian, 16A Duxton Hill",,300,,group (Culinary Arts),1.28,103.843,1*
+Born,fine,open,2021,,5,Neil Rd/Tanjong Pagar,1 Neil Rd,,350,,independent chef,1.2778,103.8435,1*
+Buona Terra,fine,open,2012,,14,Orchard,29 Scotts Rd,120,250,,independent/group,1.306,103.8325,1* Italian
+Burnt Ends,fine,open,2013,,13,Dempsey,7 Dempsey Rd,120,250,60,Unlisted->own group,1.3035,103.811,1*; ex-Keong Saik
+Candlenut,fine,open,2010,,16,Dempsey,17A Dempsey Rd,80,180,,COMO group,1.304,103.81,1* Peranakan
+CUT by Wolfgang Puck,fine,open,2010,,16,Marina Bay Sands,10 Bayfront Ave,80,250,,hotel/casino+celebrity,1.284,103.8608,1* steakhouse
+Hamamoto,omakase,open,2021,,5,Tanjong Pagar,58 Tras St,200,400,,group (Culinary Arts),1.2765,103.843,1*
+Iggy's,fine,open,2004,,22,Orchard,"Hilton, 581 Orchard Rd",150,300,,independent chef,1.3045,103.8328,1*
+Jag,fine,open,2018,,8,Robertson,41 Robertson Quay,150,300,,independent chef,1.2898,103.842,1*
+Labyrinth,fine,open,2014,,12,Marina/Esplanade,"8 Raffles Ave, Esplanade Mall",150,300,,chef-owner,1.2897,103.8555,1*
+Lerouy,fine,open,2018,,8,CBD/Tanjong Pagar,3 Stanley St,120,250,,independent chef,1.278,103.845,1*
+Ma Cuisine,fine,open,2017,,9,Tanjong Pagar,38 Craig Rd,80,180,,independent,1.2795,103.8425,1* bistro
+Marguerite,fine,open,2021,,5,Marina/Gardens,"Flower Dome, Gardens by the Bay",150,300,,group (Michael Wilson),1.2815,103.8635,1*
+Nae:um,fine,open,2021,,5,Telok Ayer,161 Telok Ayer St,,280,,independent chef,1.281,103.8485,1* Korean
+Nouri,fine,open,2017,,9,CBD/Amoy,72 Amoy St,150,300,,Unlisted group,1.2798,103.8462,1*
+Omakase @ Stevens,omakase,open,2024,,2,Stevens/Orchard fringe,30 Stevens Rd,150,300,,independent/group,1.314,103.8315,1* 2025 new
+Pangium,fine,open,2022,,4,Botanic Gardens,11 Gallop Rd,,250,,group,1.313,103.815,1*
+Shisen Hanten,fine,open,2014,,12,Orchard,"Hilton/Mandarin Orchard, 333 Orchard Rd",80,180,,hotel+celebrity import,1.3028,103.833,1* Sichuan
+Summer Pavilion,fine,open,2006,,20,Marina,"Ritz-Carlton Millenia, 7 Raffles Ave",80,200,,hotel,1.291,103.86,1* Cantonese
+Sushi Ichi (Ginza),omakase,open,2012,,14,Orchard,"Marriott Tang Plaza, 320 Orchard Rd",180,350,,celebrity import/group,1.3058,103.832,"1*; opened Scotts Sq c.2012, Marriott later - sources conflict"
+Sushi Kimura+,omakase,open,2025,,1,Orchard,"Conrad Orchard, 1 Cuscaden Rd",250,380,9,chef-owner in hotel,1.3065,103.8288,1* 2026; successor concept
+Waku Ghin,fine,open,2010,,16,Marina Bay Sands,10 Bayfront Ave,,550,,casino+celebrity chef,1.284,103.8608,1* ex-2*
+Whitegrass,fine,open,2016,,10,Civic/CHIJMES,30 Victoria St,150,300,,group,1.2948,103.852,1*
+Willow,fine,open,2022,,4,CBD,39 Hong Kong St,150,300,,Ebb & Flow group,1.2885,103.8455,1*
+Lei Garden,fine,open,1996,,30,Civic/CHIJMES,30 Victoria St,60,150,,large Chinese group,1.2948,103.852,1*; year approx
+Imperial Treasure Fine Teochew,fine,open,2004,,22,Orchard,"ION Orchard, 2 Orchard Turn",60,150,,large Chinese group,1.304,103.832,1*; year approx
+Summer Palace,fine,open,2013,,13,Orchard,"Conrad Orchard, 1 Cuscaden Rd",60,150,,hotel,1.3065,103.8288,1*; rebrand approx
+Cherry Garden by Chef Fei,fine,open,2025,,1,Marina,"Mandarin Oriental, 5 Raffles Ave",80,200,,hotel,1.2915,103.8585,1* 2026 new; predecessor older
+Shinji by Kanesaka (St Regis),omakase,open,2010,,16,Tanglin/Orchard,"St Regis, 29 Tanglin Rd",250,450,15,celebrity import group,1.305,103.8265,ex-1*
+Hashida -> Iyasaka by Hashida,omakase,open,2013,,13,Sentosa,"Raffles Sentosa, 4 Bukit Manis Rd",120,250,,celebrity chef family,1.248,103.818,Hashida 2013-2024 various sites; Iyasaka 2025
+Ki-sho,omakase,open,2012,,14,Orchard,29 Scotts Rd,150,350,,independent/group,1.306,103.8325,kaiseki
+Aoki,omakase,open,2003,,23,Marina,"Millenia Walk, 9 Raffles Blvd",150,350,,independent chef-owner (ex-Les Amis),1.293,103.8595,Shaw 2003-2023; reopened Millenia Walk Jun 2024
+Tatsuya,omakase,open,1998,,28,Orchard,"Goodwood Park Hotel, 22 Scotts Rd",120,300,,hotel/independent,1.3075,103.8305,year approx
+Kuriya Dining,omakase,open,1997,,29,Great World/River Valley,1 Kim Seng Promenade,80,250,,RE&S group,1.2935,103.831,RE&S; 10-seat omakase counter
+Haku Sushi,omakase,open,2023,,3,Great World/River Valley,"Great World B1-135, 1 Kim Seng Promenade",19,68,28,RE&S group,1.2935,103.831,rolling lunch $19++
+Kou Teppan,omakase,open,2023,,3,Great World/River Valley,Great World B1-134,58,88,,RE&S group,1.2935,103.831,teppan omakase
+Sushi Ashino,omakase,open,2015,,11,CBD/Club St,"Mercure ICON, 8 Club St",200,400,,independent chef,1.282,103.8475,ex-CHIJMES; moved Club St
+Sushi Masaaki,omakase,open,2022,,4,Bugis/South Beach,26 Beach Rd,220,380,,independent chef,1.2955,103.8555,
+Teppei Japanese Restaurant,omakase,open,2011,,15,Tanjong Pagar,"1 Tras Link, Orchid Hotel",50,100,,independent/group,1.276,103.845,value omakase
+Ryo Sushi,omakase,open,2016,,10,Tanjong Pagar,"Orchid Hotel, 1 Tras Link",98,98,8,independent,1.276,103.845,value tier; year approx
+Sushi Kyuu by Shunsui,omakase,open,2020,,6,Orchard,"Orchard Plaza, 150 Orchard Rd",100,180,,Japanese group import,1.3015,103.839,year approx
+Miraku,omakase,open,2024,,2,Tanjong Pagar,"Icon Village, 12 Gopeng St",68,108,18,independent/group,1.2735,103.8435,value tier
+Gunther's,fine,open,2007,,19,Orchard/Civic,36 Purvis St,80,200,,chef-owner,1.2965,103.853,
+Restaurant Andre,fine,closed,2010,2018,8,Keong Saik/Bukit Pasoh,41 Bukit Pasoh Rd,,400,30,chef-owner+Unlisted,1.2798,103.8414,chef returned Taiwan
+Joel Robuchon Restaurant,fine,closed,2011,2018,7,Sentosa,Resorts World Sentosa,,500,,casino+celebrity licence,1.255,103.821,contract not renewed
+L'Atelier de Joel Robuchon,fine,closed,2011,2018,7,Sentosa,Resorts World Sentosa,,350,,casino+celebrity licence,1.255,103.821,
+Vianney Massot,fine,closed,2018,2020,2,CBD,39 Hong Kong St,,300,,Ebb & Flow group,1.2885,103.8455,Covid/lease
+Cheek by Jowl / Cheek Bistro,fine,closed,2016,2021,5,CBD/Boon Tat,21 Boon Tat St area,,200,,chef-led/Unlisted,1.2805,103.847,chef pivoted Cloudstreet
+Preludio,fine,closed,2018,2023,5,Tanjong Pagar/CBD,"182 Cecil St, Frasers Tower",,250,,chef-led,1.2775,103.8475,concept change
+Basque Kitchen by Aitor,fine,closed,2018,2023,5,CBD/Marina,Fullerton Waterboat House,,300,,Unlisted group,1.287,103.8535,location/demand
+Corner House,fine,closed,2014,2023,9,Botanic Gardens,1 Cluny Rd,,250,,group,1.3135,103.816,lease expiry; opened approx
+La Dame de Pic,fine,closed,2019,2024,5,Civic/Marina,"Raffles Hotel, 1 Beach Rd",,350,,hotel+celebrity licence,1.2949,103.8545,contract ended
+28 Wilkie,fine,closed,2018,2024,6,Dhoby Ghaut,28 Wilkie Rd,,250,,independent,1.3015,103.848,
+Braci,fine,closed,2016,2024,8,Boat Quay/CBD,52 Boat Quay,,250,,ilLido group,1.2875,103.8495,
+Table65,fine,closed,2018,2024,6,Sentosa,Resorts World Sentosa,,250,,casino+celebrity,1.255,103.821,
+Sommer,fine,closed,2021,2024,3,Marina/CBD,"2 Marina Blvd, The Sail",,250,,Ebb & Flow group,1.2805,103.854,lease end
+Sushi Kimura (original),omakase,closed,2016,2024,8,Orchard,"Palais Renaissance, 390 Orchard Rd",120,280,,chef-owner,1.3048,103.8325,rent+manpower quoted
+Art di Daniele Sperindio (NGS),fine,closed,2018,2024,6,Civic/Marina,National Gallery,,250,,ilLido/I'WA group,1.2903,103.8515,lease; relocation planned
+Matera,fine,closed,2019,2024,5,CBD/Marina,Fullerton Waterboat House,,250,,group,1.287,103.8535,
+Chef Kang's Private Kitchen,fine,closed,2017,2024,7,Dhoby Ghaut,25 Mackenzie Rd,,200,,chef-owner,1.304,103.849,retirement reported
+Beni,fine,closed,2015,2024,9,Orchard,"Mandarin Gallery, 333A Orchard Rd",,300,,independent/group,1.3035,103.8335,
+Tippling Club,fine,closed,2008,2024,16,Tanjong Pagar,38 Tanjong Pagar Rd,,200,,chef-owner,1.2785,103.8455,17y; burnout
+Bam! Restaurant,fine,closed,2013,2024,11,Tanjong Pagar,38 Tras St,,200,,independent,1.2768,103.8432,Spanish omakase
+Alma by Juan Amador,fine,closed,2015,2025,10,Orchard,"Goodwood Park Hotel, 22 Scotts Rd",,250,,hotel+celebrity,1.3075,103.8305,
+Euphoria,fine,closed,2020,2025,5,Tanjong Pagar,76 Tras St,,250,,chef-owner,1.2758,103.8428,lease/personal
+Esora,omakase,closed,2018,2025,7,Robertson/Mohamed Sultan,15 Mohamed Sultan Rd,,350,,Lo & Behold group,1.2882,103.841,modern Japanese
+Terra Tokyo Italian,fine,closed,2015,2025,10,Tanjong Pagar,54 Tras St,,200,,chef-founder,1.2765,103.843,10y
+Chaleur,fine,closed,2022,2025,3,Neil Rd/Tanjong Pagar,Neil Rd,,250,,unknown,1.2778,103.8435,opened/closed dates approx-unverified
+Sushi Oshino,omakase,closed,2019,2025,6,Civic/Marina,Raffles Hotel Arcade,160,400,,Kanesaka group,1.2949,103.8545,chef retired/lease
+Shinji by Kanesaka (Carlton),omakase,closed,2010,2025,15,Civic/Bras Basah,"Carlton Hotel, 76 Bras Basah Rd",180,400,13,celebrity import group,1.2935,103.8525,rebranded Keijo cheaper
+Poise,fine,closed,2022,2025,3,Keong Saik,6 Teck Lim Rd,,250,,chef-owner,1.279,103.8418,rent negotiation failed
+Cure,fine,closed,2015,2024,9,Keong Saik,21 Keong Saik Rd,,250,,chef-owner,1.2795,103.841,closure year unverified
+Imbue,fine,closed,2023,2025,2,Keong Saik,32 Keong Saik Rd,,200,,group,1.2798,103.8408,
+Osia Steak & Seafood,fine,closed?,2010,,16,Sentosa,Resorts World Sentosa,80,200,,casino/hotel,1.255,103.821,status conflicting - exclude from closed stats
+Keyaki,omakase,open,1986,,40,Marina,"Pan Pacific, 7 Raffles Blvd",55,200,128,hotel (Pan Pacific),1.2925,103.8595,kaiseki; opened year reported
+Akashi,omakase,open,1995,,31,Tanglin/Orchard,Tanglin/Paragon/VivoCity,,150,,independent local group,1.3055,103.8260,multiple outlets
+Shiraishi,omakase,open,1996,,30,Marina,"Ritz-Carlton Millenia, 7 Raffles Ave",60,200,15,independent in hotel,1.2910,103.8600,
+Tatsu,omakase,open,1996,,30,Civic/CHIJMES,30 Victoria St,28,68,24,independent,1.2948,103.8520,teppanyaki
+Fat Cow,omakase,open,2011,,15,Orchard fringe,"Camden Medical, 1 Orchard Blvd",88,178,8,Commonwealth Concepts group,1.3045,103.8225,wagyu omakase
+Mikuni,omakase,open,2011,,15,Civic/Bras Basah,"Fairmont, 80 Bras Basah Rd",58,120,,hotel (Fairmont),1.2935,103.8535,
+Sushi Ayumu by Masa Ishibashi,omakase,open,2018,,8,Orchard,"Mandarin Gallery, 333A Orchard Rd",198,380,36,independent/celebrity import,1.3035,103.8335,
+Miyu,omakase,open,2019,,7,Dempsey,13A Dempsey Rd,128,228,,independent chef-owner,1.3045,103.8085,
+Ichigo Ichie,omakase,open,2020,,6,Orchard,"Claymore Connect, 442 Orchard Rd",138,350,,independent chef-owner,1.3070,103.8300,ex-Robertson Quay
+Sushi Sato,omakase,open,2021,,5,Dempsey,6B Dempsey Rd,188,420,9,independent chef-owner,1.3040,103.8095,
+Zuicho,omakase,open,2023,,3,Marina,"Mandarin Oriental, 5 Raffles Ave",150,350,9,group import in hotel,1.2915,103.8585,kappo; year approx
+Benihana Singapore,omakase,open,2023,,3,Marina,"Millenia Walk, 9 Raffles Blvd",24,78,78,chain import,1.2930,103.8595,teppanyaki; year approx
+Takayama,omakase,closed,2017,2025,8,CBD,OUE Downtown,,350,,independent chef,1.2765,103.8485,chef moved Ki-sho; opened approx
+Nadaman (Shangri-La),omakase,closed,1982,2017,35,Orchard,"Shangri-La, 22 Orange Grove Rd",,200,,hotel/celebrity import,1.3110,103.8275,years approx
+Sushi Mieda,omakase,closed,2014,2022,8,CBD/Marina,"OUE Tower, 60 Collyer Quay",,350,8,celebrity import,1.2845,103.8535,years approx
