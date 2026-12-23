@@ -163,6 +163,14 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:30px 0 46px;colo
 .sources li{margin:.4em 0;break-inside:avoid}
 .scorebar{height:10px;background:var(--panel2);border-radius:6px;overflow:hidden;min-width:90px}
 .scorebar i{display:block;height:100%;background:var(--jade)}
+/* spending-shift section */
+.trow{display:grid;grid-template-columns:150px 1fr 92px;gap:10px;align-items:center;margin:9px 0;font-size:.9rem}
+.trow .track{height:20px;border-radius:6px;background:var(--panel2);overflow:hidden}
+.trow .fill{display:block;height:100%;background:var(--jade);border-radius:6px}
+.trow .fill.red{background:var(--verm)} .trow .fill.gold{background:var(--gold)} .trow .fill.navy{background:var(--navy)}
+.trow .val{font-family:"IBM Plex Mono",monospace;font-size:.82rem;text-align:right}
+.era{font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--verm);font-weight:600}
+@media(max-width:560px){.trow{grid-template-columns:104px 1fr 76px;font-size:.82rem}}
 .grid2>*,.grid3>*,.explorer>*,.sim>*{min-width:0}
 .card{min-width:0;overflow-wrap:break-word}
 .tblwrap{max-width:100%}
@@ -182,6 +190,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:30px 0 46px;colo
 <body>
 <nav aria-label="Sections"><div class="wrap">
   <a href="#verdict">Verdict</a><a href="#survival">Survival census</a><a href="#michelin-audit">Michelin audit</a><a href="#gap-audit">Rebrands · Korean · Tempura</a><a href="#social-audit">Social audit</a><a href="#listicle-audit">Listicle verification</a><a href="#budget-stratum">Budget/viral stratum</a><a href="#map-section">Map explorer</a><a href="#ownership">Who owns it?</a>
+  <a href="#spending-shift">Spending shift?</a>
   <a href="#money">P&amp;L &amp; capital</a><a href="#simulator">Simulator</a><a href="#winners">Winning models</a>
   <a href="#value">Diner value</a><a href="#method">Method &amp; sources</a>
 </div></nav>
@@ -717,6 +726,108 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:30px 0 46px;colo
   </div>
 </section>
 
+<section id="spending-shift">
+  <div class="sec-head"><h2>Is the splurge moving overseas? Pre-Covid, Covid, post-Covid</h2>
+  <p>Your hypothesis, tested rather than assumed: Singaporeans now spend the fine-dining dollar abroad — especially in Japan — instead of at local omakase and tasting-menu counters. All money SGD, nominal unless labelled real or volume. Checked 23 Dec 2026.</p></div>
+
+  <div class="verdict" style="margin-top:0">
+    <h3>Verdict: partially supported — real and material, not the whole story.</h3>
+    <p>Singaporeans spend <strong>more nominal dollars</strong> eating out than pre-Covid, yet restaurants sell <strong>far less volume</strong>; outbound travel is back to 2019 levels in trips and well above it in Japan intensity; and a Tokyo one-star dinner now costs roughly <strong>Singapore mid-tier money</strong>. MTI itself attributes F&amp;B weakness partly to locals' outbound shift. But oversupply (<strong>+24% F&amp;B entities, 2019–25</strong>), labour and ingredient costs, and rent-renewal cliffs are co-equal causes. The mechanism is mainly <strong>Japan price arbitrage plus trading down locally</strong> — not a collapse in eating out. <span class="src" style="color:#b9cdc4">DOS/SingStat, MTI, JNTO/Japan Tourism Agency, UOB; decomposition is judgement, not measurement — see below.</span></p>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi red"><div class="n">−23.7%</div><div class="l">restaurant <b>volume</b>, Jan–Oct 2026 vs Jan–Oct 2019 (nominal −7.4%). Cafés volume +33.1% over the same span. <span class="src">SingStat F&amp;B Services Index via Daily Study SG tabulation</span></div></div>
+    <div class="kpi green"><div class="n">+48%</div><div class="l">Japan arrivals from Singapore, 2025 vs 2019: 492k → 726k. <span class="src">JNTO</span></div></div>
+    <div class="kpi gold"><div class="n">¥124.27</div><div class="l">per S$1, Dec 2026 spot — a Singapore diner's yen budget is <b>+55.5%</b> vs the 2019 average (¥79.9). <span class="src">Straits Times spot; ECB-based annual averages via fxrates.com</span></div></div>
+    <div class="kpi"><div class="n">S$255–280</div><div class="l">average Tokyo 1★ sushi dinner (¥31,629), converted; ~S$280 with 10% service. Singapore premium 1★ dinner: S$420–510 nett. <span class="src">starredbill.com aggregator, Oct–Dec 2026; conversion is an estimate</span></div></div>
+  </div>
+
+  <div class="callout"><p><b>First, the honest limit:</b> no official fine-dining or omakase spending series exists. “Restaurants” in SingStat/HES data includes casual full-service and is the closest proxy — it is <b>not</b> fine-dining demand. Every claim below carries that hedge, and correlation is not causation: weak yen, GST rises, cost inflation, oversupply and reopening all coincide in 2023–25.</p></div>
+
+  <div class="grid3">
+    <div class="card"><p class="era">Pre-Covid · 2017/18–2019</p><h3>Premiumising at home</h3>
+      <ul class="tight">
+        <li>Households ate out for <b>S$810/month</b> (2017/18), of which restaurants/cafés/pubs S$296. <span class="src">DOS Household Expenditure Survey</span></li>
+        <li>Restaurant sales index <b>103.7</b> in 2019 (2017=100, nominal); cafés/food courts/other 103.3. <span class="src">SingStat FSI</span></li>
+        <li>Resident departures (air+sea) <b>10.711m</b>; Japan arrivals 492k; ¥79.9/S$. <span class="src">ICA via SingStat; JNTO</span></li>
+        <li>Michelin starred count 44 (2019), on its way to the 2023 peak of 55.</li>
+      </ul></div>
+    <div class="card"><p class="era">Covid · 2020–2022</p><h3>The trough — and the pivot</h3>
+      <ul class="tight">
+        <li>Restaurant sales crashed to <b>69.4</b> (2020) and 70.0 (2021), recovering only to 93.5 in 2022 — while fast food stayed above 2019 throughout. <span class="src">SingStat FSI</span></li>
+        <li>Departures collapsed to 1.543m (2020) and ~0.83m (2021); Changi fell from 68.3m to 3.1m passengers. <span class="src">ICA; Changi Airport Group reporting</span></li>
+        <li>Household overseas-travel spend read S$297/month in HES 2023 vs S$339 in 2017/18 — a Covid-trough reading (2022–23 recall), <b>not</b> post-Covid steady state. <span class="src">DOS</span></li>
+        <li>Closures in this census were <b>not</b> concentrated here — the cull came later, in 2024–25.</li>
+      </ul></div>
+    <div class="card"><p class="era">Post-Covid · 2023–2026</p><h3>Nominal up, volume down, occasions exported</h3>
+      <ul class="tight">
+        <li>Eating out <b>S$966/month</b> per household (2023, +19.3% nominal, ~+2% real [derived]); restaurants/cafés/pubs S$403 (+36.1% nominal, ~+17% real [derived]). <span class="src">DOS HES 2023; real terms derived against CPI, windows don't align exactly</span></li>
+        <li>Yet restaurant sales <b>95.2 in 2025 vs 103.7 in 2019</b> (−8.2% nominal despite ~+21.8% cumulative menu CPI, 2019–25); MTI real F&amp;B growth ~−1% in both 2024 and 2025. <span class="src">SingStat; MTI</span></li>
+        <li>Departures 10.674m in 2025 (99.7% of 2019); Changi a record 69.98m; Japan 726k. Revenge travel has normalised in trip counts — Japan intensity has not. <span class="src">ICA; JNTO; Business Times</span></li>
+        <li>Michelin starred 55 (2023) → 42 (2025) → 45 (2026); budget stratum median age just 3 years — trading down locally, splurging overseas, fits.</li>
+      </ul></div>
+  </div>
+
+  <div class="grid2" style="margin-top:18px">
+    <div class="card">
+      <h3>Local restaurants: nominal sales, 2017 = 100</h3>
+      <div class="trow"><span>2019</span><span class="track"><span class="fill" style="width:94%"></span></span><span class="val">103.7</span></div>
+      <div class="trow"><span>2020</span><span class="track"><span class="fill red" style="width:63%"></span></span><span class="val">69.4</span></div>
+      <div class="trow"><span>2021</span><span class="track"><span class="fill red" style="width:64%"></span></span><span class="val">70.0</span></div>
+      <div class="trow"><span>2022</span><span class="track"><span class="fill gold" style="width:85%"></span></span><span class="val">93.5</span></div>
+      <div class="trow"><span>2023</span><span class="track"><span class="fill gold" style="width:89%"></span></span><span class="val">98.3</span></div>
+      <div class="trow"><span>2024</span><span class="track"><span class="fill gold" style="width:90%"></span></span><span class="val">98.7</span></div>
+      <div class="trow"><span>2025</span><span class="track"><span class="fill red" style="width:87%"></span></span><span class="val">95.2</span></div>
+      <p class="small">Cafés/food courts/other went 103.3 (2019) → <b>121.2</b> (2025). This is segment rotation away from full-service restaurants, not a general eating-out collapse. FSI covers ~270 F&amp;B enterprises plus delivery aggregates, excludes individual hawker/food-court stalls, and sales exclude GST.</p>
+      <p class="src">SingStat F&amp;B Services Index, annual current prices (2017=100), via data.gov.sg. Volume comparison (Jan–Oct 2026 vs 2019) from the rebased 2025=100 series via Daily Study SG — don't splice the two bases' sub-categories.</p>
+      <p class="small"><b>GST is a minor actor:</b> 7%→8%→9% adds only +1.87% cumulative to a bill if fully passed through, vs ~+21.8% restaurant/café/pub CPI 2019–25 (2022: +5.0%, 2023: +5.9%, 2024: +3.8%, 2025: +0.9%). Operators felt a discrete “chill” at the Jan 2024 step, but arithmetic says costs and pricing did the heavy lifting. <span class="src">IRAS; SingStat CPI via secondary table</span></p>
+    </div>
+    <div class="card">
+      <h3>Outbound: Japan arrivals from Singapore</h3>
+      <div class="trow"><span>2019</span><span class="track"><span class="fill navy" style="width:68%"></span></span><span class="val">492k</span></div>
+      <div class="trow"><span>2023</span><span class="track"><span class="fill" style="width:81%"></span></span><span class="val">591k</span></div>
+      <div class="trow"><span>2024</span><span class="track"><span class="fill" style="width:95%"></span></span><span class="val">691k</span></div>
+      <div class="trow"><span>2025</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">726k</span></div>
+      <p class="small">Spend per visitor in Japan rose ~¥173k (2019) → ¥319,901 (2025) — derived ~S$2,166 → ~S$2,793 at average FX, so the SGD cost per trip rose only ~29% while yen spend rose ~85%: the FX cushion. Food &amp; drink alone was ¥64,899/visitor in 2025 (~S$567 derived). 84.1% of citizens travelled overseas in the 12 months to Jun 2025 (79.0% in 2015); median 4 overnight trips. <span class="src">JNTO; Japan Tourism Agency visitor survey; DOS</span></p>
+      <p class="small"><b>Not only Japan:</b> UOB cardholders' overseas spend rose ~15% y/y in 1H2025, Malaysia +20% (half in Johor), and dining is ~15% of Johor billings — leakage to JB/KL/Bangkok hits mid-priced and weekend trade. Balance-of-payments travel imports were S$41.2bn in 2024 vs exports S$32.7bn (deficit ~S$8.4bn) — a broad perimeter including business/education travel; don't blend it with household or card figures. Resident departures exclude land crossings to Malaysia, so total overseas trips are understated (MTI: ~24.9m all-mode citizen trips in 2019). <span class="src">UOB, 29 Sep 2025; SingStat BOP; MTI parliamentary reply</span></p>
+      <p class="small">And MTI said it plainly in 2Q2025: F&amp;B shrank “due in part to a sustained increase in outbound travel by locals”, with consumer-facing sectors expected to stay lacklustre from the “continued shift in locals' spending abroad”. <span class="src">MTI Economic Survey</span></p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h3>The arbitrage, worked: what S$300 nett buys [estimate/model]</h3>
+    <p>S$300 nett in Singapore is a S$250++ menu — premium lunch, entry premium dinner, or a mid-tier dinner plus a drink. Converted, S$300 is <b>¥37,281</b> at Dec 2026 spot vs ¥23,970 at the 2019 average. In Tokyo that buys the <b>average one-star sushi dinner (¥31,629)</b> with ¥5,652 left for drinks; even with 10% service it's ~S$280 all-in — below S$300 nett, and S$80 below what a “S$300++” Singapore menu actually costs (S$360 nett). At a constant yen price, that Tokyo dinner fell from ~S$396 to ~S$255 in SGD terms — <b>~40–45% below a Singapore premium 1★ dinner</b> (S$420–510 nett), for a counter in the fish's home market.</p>
+    <div class="trow"><span>SG mid dinner (~S$198++)</span><span class="track"><span class="fill gold" style="width:46%"></span></span><span class="val">~S$237 nett</span></div>
+    <div class="trow"><span>Tokyo 1★ avg dinner</span><span class="track"><span class="fill" style="width:55%"></span></span><span class="val">S$255–280</span></div>
+    <div class="trow"><span>Osaka 1★ avg dinner</span><span class="track"><span class="fill" style="width:57%"></span></span><span class="val">S$265–292</span></div>
+    <div class="trow"><span>Bangkok benchmark (Masato premium)</span><span class="track"><span class="fill" style="width:53%"></span></span><span class="val">~S$270 all-in</span></div>
+    <div class="trow"><span>KL full omakase (Azabu)</span><span class="track"><span class="fill" style="width:56%"></span></span><span class="val">S$249–288</span></div>
+    <div class="trow"><span>SG premium 1★ dinner</span><span class="track"><span class="fill red" style="width:100%"></span></span><span class="val">S$420–510 nett</span></div>
+    <p class="small">FX per S$1, 2019 avg → Dec 2026 spot: JPY 79.9 → 124.27 (<b>+55.5%</b>); THB +15.0%; MYR +5.7% (KL arbitrage peaked in 2024 at +12.8% and has partly closed — KL's remaining gap is local price level, not FX). Osaka lunch omakase runs S$71–127 all-in. Bangkok/KL prices are guide/menu snapshots with conflicts flagged in research (e.g. Sushi Masato's current star status is disputed — don't quote it as current); KL's trophy end (Taka by Sushi Saito dinner ~S$436–506) converges with Singapore premium.</p>
+    <p class="small"><b>Caveats that matter:</b> yen menus have risen since 2019, so the true 2019 gap was smaller — direction robust, level illustrative. Top Tokyo counters are not cheap (Hashimoto 1★ ¥41,500 ≈ S$367 all-in; Harutaka 3★ ¥66,000 ≈ S$584) — arbitrage lives at the 1★ middle, exactly the tier Singapore lost in 2025 (one-stars 42→32). Flights, hotels, booking difficulty and tourist dual-pricing aren't costed: this is menu arbitrage for someone <i>already travelling</i>, which is the relevant margin for special-occasion substitution. Operators describe the same drain: 1-Group's Joseph Ong cites strong-SGD weekend getaways to Bangkok/Tokyo/Shanghai for special occasions — “competition is no longer just the local operators”. <span class="src">starredbill.com; venue menus; Straits Times, Dec 2026</span></p>
+  </div>
+
+  <div class="grid2" style="margin-top:18px">
+    <div class="card">
+      <h3>Rival explanations — quantified, not hand-waved</h3>
+      <ul class="tight">
+        <li><b>Oversupply (first-order).</b> F&amp;B entities +24% 2019–25 (MTI via secondary reporting of a parliamentary reply; primary text not retrieved), faster than population; 2024 saw 3,793 openings vs 3,047 closures. Restaurant volume −23.7% against +24% entities means per-venue volume fell far more — oversupply arithmetic even with flat demand. Sector profit: 1.1¢ per S$1 (2023).</li>
+        <li><b>Costs (first-order).</b> Labour/DRC ceiling 35%, S Pass levy S$650/mo, fine-dining staff ~1.5× café cost; &gt;90% of food imported, operator-reported seafood/meat/oil +12–30% since 2023, one chef-owner's overseas freight doubled in 2026 (margin ~10% → 6–7%). Costs explain price rises and margin death; they don't explain missing occasions.</li>
+        <li><b>Rent: cliff, not tide.</b> URA Central Region retail rents sat below 2019 for most of 2020–25, only surpassing pre-Covid prime levels in 2025 (CBRE). Renewal hikes of 20–49% are operator-reported and selected — fatal for specific rooms, not a market-wide explosion.</li>
+        <li><b>Trading down locally (real rotation).</b> Cafés volume +33%, Bib Gourmand 89→97, the S$68–98 budget stratum — but its closed median lifespan is 4.5 years. Trading down fills seats; it doesn't guarantee operator profit.</li>
+        <li><b>Tourist/corporate demand is not the missing leg in aggregate:</b> tourism receipts a record S$32.8bn in 2025, visitor F&amp;B S$4.91bn, MICE S$2.3bn — but arrivals still ~11.5% below 2019 and spend concentrates in hotels/destination venues. EP holders are only +5% vs Dec 2019 (~203k) — the expense-account pool is flat while supply grew 24%. Corporate catering booms (+17.8% y/y, Q2 2025) while corporate fine-dining lunches thin out with WFH. <span class="src">STB via CNA; MOM; CNA</span></li>
+        <li><b>Interest rates: secondary.</b> 3M SORA peaked at 3.75% (Oct 2023), back to ~1.5% by Dec 2026. Principal repayment on a short lease hurts more than the rate.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>So how much is overseas substitution?</h3>
+      <p><b>[Judgement, not measured]</b> Overseas substitution plausibly explains a <b>material minority</b> of restaurant volume softness — MTI's own attribution, Japan/JB leakage, and a 40–45% Tokyo price gap are too large to be noise, and it bites hardest at the S$250+ special-occasion tier, weaker at weekly mid-tier. But it cannot carry the whole −23.7% volume story against +24% supply. Cleanest summary: <b>costs explain the prices, oversupply explains the per-venue squeeze, substitution explains the missing splurge occasions, trading down explains the format shift</b> to cafés and budget counters.</p>
+      <p>Who is insulated: hotel/casino flagships capturing tourist/MICE spend, groups with catering and value funnels, lunch-led budget counters in low-rent clusters. Who is exposed: independent 20–40-seat dinner-only tasting rooms at S$250–450++ dependent on local repeat splurges and expat expense accounts — precisely the one-star cohort that fell 42→32. Local omakase now has to sell scarcity, chef and access, not “Japanese fine dining” generically, because the generic version is cheaper in Japan and 726k trips a year prove it first-hand. <span class="src">Inference from the trip/spend data, not a surveyed motive</span></p>
+      <p><b>What would settle it — open question, marked plainly:</b> anonymised card spend (MCC 5812/5813) by merchant geography for Singapore-issued cards 2019–26, reservation-platform covers by price tier, and hotel F&amp;B department revenue. None is public in usable form; bank disclosures are own-cardholder samples, directional only. Next HES (~2028) will be the first clean post-Covid household read. Watch meanwhile: FSI restaurant volume, MTI F&amp;B real growth, JPY/SGD, JNTO Singapore arrivals, UOB/DBS overseas card growth.</p>
+    </div>
+  </div>
+</section>
+
 <section id="money">
   <div class="sec-head"><h2>The P&amp;L: where a S$350 dinner goes</h2>
   <p>Private omakase P&amp;Ls are not disclosed. What follows is labelled throughout: <b>[Sourced]</b> published figures, <b>[Estimate/model]</b> calibrated arithmetic — never a named restaurant's actuals.</p></div>
@@ -981,6 +1092,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:30px 0 46px;colo
         <li><b>Ownership:</b> all 151 main-census rows mapped to a normalised group/operator (operator distinguished from landlord/hotel brand where known; independents as singletons for concentration/HHI); stars parsed from census notes (~60, approximate); budget stratum ownership analysed on its 44-row census before the Sushi to Sumi referral. Listed P&amp;L is latest FY to 23 Dec 2026; private groups do not disclose P&amp;L and no revenue was invented.</li>
         <li><b>Economics:</b> listed-group filings + operator interviews anchor the template; unit models are calibrated estimates with stated assumptions (26 trading days mid/value, 22 high-end; other variable 4%).</li>
         <li><b>Value:</b> 30-venue price research checked 23 Dec 2026; ++ vs nett flagged where sources state it; booking difficulty L/M/H as defined in research.</li>
+        <li><b>Spending shift:</b> no official fine-dining/omakase spending series exists — “restaurants” (FSI/HES) is a proxy including casual full-service. Nominal unless labelled real/volume; HES real terms and Japan SGD spend are derived estimates; BOP travel, household travel and card figures are different perimeters and are never blended; Tokyo averages are aggregator-compiled (Oct–Dec 2026) with varying service-charge treatment; the 2019 Tokyo comparison holds yen prices flat for illustration. The decomposition (material minority vs oversupply/costs) is labelled judgement, not measurement.</li>
         <li><b>Coordinates</b> are approximate (±~300 m) for clustering only. <b>Seats</b> often conflict between sources — order-of-magnitude. <b>Ownership</b> is a simplified classification inferred from operator descriptions.</li>
       </ul>
     </div>
@@ -998,6 +1110,7 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:30px 0 46px;colo
         <li><b>Audit open items:</b> opening years unverified for Nishikane, Sushi Hare and Sushi Masa by Ki-setsu (excluded from age stats); Ginza Sushi Arai exact price unverified (~S$250–400+); Aro lunch same-menu assumed; Sushi Hare's Michelin tier to verify. The listicle pass is done (15 added) and the budget stratum is in as its own layer — but claim “audited”, not “complete”: non-Michelin omakase completeness was thin and quiet counters leave little trace.</li>
         <li><b>Sushi Kyuu</b> is resolved closed, but closure year/reason remain unverified (excluded from lifespan/year stats). <b>Budget stratum weak rows:</b> Roku Sake Bar (social-only, status unconfirmed), Ryu Ichi, Torimaro, Fukuda Yakitori Dining (single-guide/soft prices); several 2025–26 opening years approximate; DOMO included as tasting format, flagged not-a-counter.</li>
         <li>Whether value omakase (Haku-type) out-survives premium counters this cycle is the live experiment to watch.</li>
+        <li><b>Spending-shift data gaps:</b> fine-dining-only spend, market-wide card dining by geography, reservation covers by price tier and hotel F&amp;B department revenue are not public in usable form; MTI's +24% entity growth is verified via secondary reporting, primary parliamentary text not retrieved; Bangkok/KL menu snapshots carry conflicts (flagged in place); 2026 figures are partial-year (FSI/CPI to Oct/Sep, departures/Changi Jan–Oct).</li>
       </ul>
     </div>
   </div>
@@ -1026,6 +1139,8 @@ footer{margin-top:70px;border-top:1px solid var(--line);padding:30px 0 46px;colo
       <li>Listicle verification (23 Dec 2026) — <a href="https://www.straitstimes.com/life/food/food-picks-tokyos-nikuya-tanaka-makes-overseas-debut-here-with-wagyu-omakase-from-350" target="_blank" rel="noopener">Straits Times (Nikuya Tanaka)</a>; <a href="https://www.shunsui.sg/" target="_blank" rel="noopener">shunsui.sg</a>; <a href="https://www.opentable.com/restaurant/profile/286502" target="_blank" rel="noopener">OpenTable (Sushi Kyuu closure)</a>; <a href="https://www.businesstimes.com.sg/lifestyle/food-drink/veteran-fb-players-revamp-or-open-new-restaurants-stay-competitive" target="_blank" rel="noopener">Business Times (Hachi)</a>; <a href="https://www.straitstimes.com/life/food/fb-closures-on-dec-31-sugarra-at-rws-asu-at-labrador-house-amo-in-hongkong-street" target="_blank" rel="noopener">Straits Times (ASU closure)</a>; <a href="https://www.tatlerasia.com/dining/food/best-affordable-omakase-and-tasting-experiences-singapore" target="_blank" rel="noopener">Tatler (Sushi to Sumi)</a>; venue/official menus as named per row in the listicle section.</li>
       <li>Budget/viral stratum (23 Dec 2026) — budget census of 44 venues (social-first discovery, second-source checks where flagged) + Sushi to Sumi referral; prices, opening years and closures as noted per venue in the stratum table; Orchard Plaza asking rents from Dec 2026 listings; platform status (Chope/Grab Dine Out, Quandoo, Fave, eatigo) verified 23 Dec 2026; economics are labelled models, not actuals.</li>
       <li>Ownership concentration (23 Dec 2026) — <a href="https://www.businesstimes.com.sg/lifestyle/food-drink/les-amis-group-consolidates-brings-all-japanese-restaurants-under-one-roof" target="_blank" rel="noopener">Business Times (Les Amis 31 outlets/18 concepts)</a>; <a href="https://links.sgx.com/FileOpen/RES-FY2024%20Full%20Year%20Results.ashx?App=Announcement&amp;FileID=816445" target="_blank" rel="noopener">RE&amp;S FY2024 results (SGX)</a>; <a href="https://www.restaurantpangium.sg/" target="_blank" rel="noopener">Pangium/COMO</a>; <a href="https://marguerite.com.sg/wp-content/uploads/2024/10/Marguerite-Weddings-Deck-Web.pdf" target="_blank" rel="noopener">Marguerite/Unlisted (PDF)</a>; <a href="https://theconnoisseurcollective.sg/about-us/" target="_blank" rel="noopener">TCCG (Buona Terra/Ki-sho)</a>; listed-group latest-FY filings via SGX and Business Times reporting as tabled in the ownership section.</li>
+      <li>Spending shift: local — <a href="https://www.singstat.gov.sg/files/a379514d-c004-46ad-9c12-1046b4e33ba0.pdf" target="_blank" rel="noopener">DOS HES 2023 key indicators (PDF)</a>; <a href="https://data.gov.sg/datasets/d_f2a6e31b801445350bbeda1c895d455e/view" target="_blank" rel="noopener">SingStat FSI annual (data.gov.sg)</a>; <a href="https://www.dailystudysg.com/articles/fb-sells-less-than-in-2019-at-higher-prices" target="_blank" rel="noopener">Daily Study SG FSI volume tabulation</a>; <a href="https://www.singstat.gov.sg/files/e1a1dcd8-a96c-4bb9-a250-b826569ba88f.pdf" target="_blank" rel="noopener">MTI 2Q2025 Economic Survey (PDF)</a>; <a href="https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-rate-change/gst-rate-change-for-consumers1" target="_blank" rel="noopener">IRAS GST rate change</a></li>
+      <li>Spending shift: outbound &amp; arbitrage — <a href="https://www.jnto.go.jp/en/news/20260121.pdf" target="_blank" rel="noopener">JNTO arrivals 2025 (PDF)</a>; <a href="https://tablebuilder.singstat.gov.sg/table/TS/M650671" target="_blank" rel="noopener">SingStat outbound departures M650671</a>; <a href="https://www.uobgroup.com/uobgroup/newsroom/news-releases/2025/uob-cross-border-card-rewards-redemption.page" target="_blank" rel="noopener">UOB cross-border card spend</a>; <a href="https://fxrates.com/history/sgd-to-jpy-rate" target="_blank" rel="noopener">SGD/JPY annual averages</a>; <a href="https://starredbill.com/japan/tokyo/sushi/" target="_blank" rel="noopener">starredbill Tokyo starred sushi</a>; <a href="https://starredbill.com/japan/osaka/sushi/" target="_blank" rel="noopener">starredbill Osaka</a>; <a href="https://www.straitstimes.com/life/food/pivot-or-perish-how-restaurants-are-giving-diners-what-they-want?ref=more-on-this-topic" target="_blank" rel="noopener">Straits Times “Pivot or perish”</a>; <a href="https://www.channelnewsasia.com/singapore/singapore-tourism-board-record-tourism-receipts-updates-6106496" target="_blank" rel="noopener">CNA/STB tourism receipts</a>; <a href="https://www.mom.gov.sg/foreign-workforce-numbers" target="_blank" rel="noopener">MOM foreign workforce numbers</a></li>
       <li>Burnt Ends history — <a href="https://burntendshospitalitygroup.com/our-journey/" target="_blank" rel="noopener">Burnt Ends Hospitality Group</a></li>
     </ul>
   </details>
